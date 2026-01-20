@@ -1,5 +1,3 @@
-# 03 – Diagramas del Sistema
-
 ## Diagramas del Sistema
 
 En esta sección se presentan los diagramas utilizados para el análisis, diseño y comprensión del sistema **El Monje**.  

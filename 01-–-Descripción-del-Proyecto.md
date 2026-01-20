@@ -1,5 +1,3 @@
-## Descripción del Proyecto
-
 ### Introducción
 
 El proyecto **Reserva de Café** consiste en el diseño e implementación de una plataforma web de comercio electrónico para una cafetería dedicada a la comercialización de **café arábigo de altura**.

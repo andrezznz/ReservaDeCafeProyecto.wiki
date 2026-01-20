@@ -13,7 +13,7 @@ diseño, arquitectura, tecnologías, despliegue y control del sistema de comerci
 2. [Requisitos del Sistema](https://github.com/andrezznz/ReservaDeCafeProyecto/wiki/02-%E2%80%93-Descripci%C3%B3n-del-Proyecto)
 3. [Diagramas del Sistema](https://github.com/andrezznz/ReservaDeCafeProyecto/wiki/03-%E2%80%90-Diagramas-del-Sistema)
 4. [Arquitectura y Diseño](https://github.com/andrezznz/ReservaDeCafeProyecto/wiki/04-%E2%80%90-Arquitectura-y-Dise%C3%B1o)
-5. [[Roles y Permisos](https://chatgpt.com/c/07-Roles-y-Permisos)](07-Roles-y-Permisos)
+5. [Roles y Permisos](https://github.com/andrezznz/ReservaDeCafeProyecto/wiki/05-%E2%80%90-Roles-y-Permisos)
 
 ---
 
